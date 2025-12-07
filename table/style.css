@@ -1,0 +1,25 @@
+table {
+    width: 300px;
+    border-collapse: collapse;
+    margin: 20px auto;
+    font-family: Arial;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.heading {
+    background-color: green;
+    color: white;
+}
+
+.odd {
+    background-color: white;
+}
+
+.even {
+    background-color: lightgray;
+}
